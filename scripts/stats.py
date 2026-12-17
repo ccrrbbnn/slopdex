@@ -9,7 +9,8 @@ def read_previous_urls(path):
     if not path.exists():
         return None
 
-    return set(path.read_text(encoding="utf-8").split())
+    text = path.read_text(encoding="utf-8").replace("https://www.youtube.com", "")
+    return set(text.split())
 
 
 def read_last_modified(path):
