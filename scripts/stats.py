@@ -67,3 +67,5 @@ def save_stats(path, lists, commit):
 
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
+
+    return stats
