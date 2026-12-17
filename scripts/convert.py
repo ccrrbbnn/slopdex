@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 import stats
+from readme import write_readme
 
 CHANNEL_URL = "/channel/"
 CHANNEL_ID_PATTERN = re.compile(r"UC[0-9A-Za-z_-]{22}")
@@ -67,7 +68,7 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
 
     lists = {name: process_list(name, source_dir, output_dir) for name in LISTS}
-    stats.save_stats(STATS_PATH, lists, sys.argv[3])
+    write_readme(stats.save_stats(STATS_PATH, lists, sys.argv[3]))
 
 
 if __name__ == "__main__":
