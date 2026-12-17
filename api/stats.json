@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-17T02:22:30Z",
+  "last_run": "2026-12-17T02:23:11Z",
   "last_change": "2026-12-17T02:12:37Z",
-  "total_runs": 6,
+  "total_runs": 7,
   "tracking_since": "2026-12-17T02:04:47Z",
   "source": {
     "repository": "override92/aislist",
@@ -32,6 +32,13 @@
     }
   },
   "history": [
+    {
+      "time": "2026-12-17T02:23:11Z",
+      "channels": 87897,
+      "source_entries": 90549,
+      "added": 0,
+      "removed": 0
+    },
     {
       "time": "2026-12-17T02:22:30Z",
       "channels": 87897,
