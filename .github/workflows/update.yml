@@ -37,4 +37,5 @@ jobs:
           git add urls api
           git diff --cached --quiet && exit 0
           git commit -m "Update channel URLs"
+          git pull --rebase -X theirs origin main
           git push
