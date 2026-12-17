@@ -4,7 +4,7 @@ from pathlib import Path
 
 import stats
 
-CHANNEL_URL = "https://www.youtube.com/channel/"
+CHANNEL_URL = "/channel/"
 CHANNEL_ID_PATTERN = re.compile(r"UC[0-9A-Za-z_-]{22}")
 
 LISTS = ("blocklist", "warnlist")
