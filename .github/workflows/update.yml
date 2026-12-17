@@ -1,0 +1,40 @@
+name: Update channel URLs
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/update.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-urls
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+
+      - name: Check out AiSList
+        uses: actions/checkout@v4
+        with:
+          repository: override92/aislist
+          path: upstream
+
+      - name: Build channel URLs
+        run: python3 scripts/convert.py upstream/AiSList urls "$(git -C upstream rev-parse HEAD)"
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add urls api
+          git diff --cached --quiet && exit 0
+          git commit -m "Update channel URLs"
+          git push
