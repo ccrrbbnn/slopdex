@@ -4,21 +4,22 @@
 
 | List | Indexed | In AiSList | Added | Removed | Source updated |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Blocklist | 90,594 | 93,004 | 1 | 23 | 25/12/2026 |
-| Warnlist | 1,486 | 1,526 | 1 | 0 | 25/12/2026 |
+| Blocklist | 90,594 | 93,002 | 0 | 0 | 25/12/2026 |
+| Warnlist | 1,486 | 1,526 | 0 | 0 | 25/12/2026 |
 
 | | |
 | --- | --- |
-| Last run | 25/12/2026 03:08 AM |
+| Last run | 25/12/2026 10:35 AM |
 | Last change | 25/12/2026 03:08 AM |
-| Total runs | 41 |
+| Total runs | 42 |
 | Tracking since | 17/12/2026 02:04 AM |
-| Source commit | [`7b41e42`](https://github.com/override92/aislist/commit/7b41e427aaa84c7c3cd1df44ef0e68dd1aa4f2d4) |
+| Source commit | [`1c750a6`](https://github.com/override92/aislist/commit/1c750a6178f60790f6c7f68e008e94064e877701) |
 
 ## Recent runs
 
 | Time | Channels | Added | Removed |
 | --- | ---: | ---: | ---: |
+| 25/12/2026 10:35 AM | 92,080 | 0 | 0 |
 | 25/12/2026 03:08 AM | 92,080 | 2 | 23 |
 | 24/12/2026 10:56 PM | 92,101 | 2 | 41 |
 | 24/12/2026 05:46 PM | 92,140 | 8 | 30 |
@@ -28,4 +29,3 @@
 | 23/12/2026 05:18 PM | 92,200 | 1 | 13 |
 | 23/12/2026 10:01 AM | 92,212 | 405 | 16 |
 | 23/12/2026 02:22 AM | 91,823 | 0 | 0 |
-| 22/12/2026 09:58 PM | 91,823 | 6 | 16 |
