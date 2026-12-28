@@ -1,24 +1,25 @@
 ## Stats
 
-**92,419 channels indexed**
+**93,218 channels indexed**
 
 | List | Indexed | In AiSList | Added | Removed | Source updated |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Blocklist | 90,925 | 93,424 | 0 | 0 | 27/12/2026 |
-| Warnlist | 1,494 | 1,534 | 0 | 0 | 27/12/2026 |
+| Blocklist | 91,704 | 94,594 | 789 | 10 | 28/12/2026 |
+| Warnlist | 1,514 | 1,566 | 20 | 0 | 28/12/2026 |
 
 | | |
 | --- | --- |
-| Last run | 27/12/2026 11:55 PM |
-| Last change | 27/12/2026 07:48 PM |
-| Total runs | 53 |
+| Last run | 28/12/2026 06:37 AM |
+| Last change | 28/12/2026 06:37 AM |
+| Total runs | 54 |
 | Tracking since | 17/12/2026 02:04 AM |
-| Source commit | [`2e8281b`](https://github.com/override92/aislist/commit/2e8281b39fc6474641aa61457545fa54288831f8) |
+| Source commit | [`a49a619`](https://github.com/override92/aislist/commit/a49a61999e9fe91fe4f37ddf9dcf69926ecd2396) |
 
 ## Recent runs
 
 | Time | Channels | Added | Removed |
 | --- | ---: | ---: | ---: |
+| 28/12/2026 06:37 AM | 93,218 | 809 | 10 |
 | 27/12/2026 11:55 PM | 92,419 | 0 | 0 |
 | 27/12/2026 07:48 PM | 92,419 | 4 | 13 |
 | 27/12/2026 02:40 PM | 92,428 | 0 | 16 |
@@ -28,4 +29,3 @@
 | 26/12/2026 04:26 PM | 92,186 | 0 | 11 |
 | 26/12/2026 10:00 AM | 92,197 | 0 | 0 |
 | 26/12/2026 03:01 AM | 92,197 | 166 | 19 |
-| 25/12/2026 10:57 PM | 92,050 | 0 | 14 |
