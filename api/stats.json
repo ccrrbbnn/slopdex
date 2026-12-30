@@ -1,30 +1,30 @@
 {
-  "last_run": "2026-12-29T23:39:52Z",
-  "last_change": "2026-12-29T23:39:52Z",
-  "total_runs": 59,
+  "last_run": "2026-12-30T06:30:40Z",
+  "last_change": "2026-12-30T06:30:40Z",
+  "total_runs": 60,
   "tracking_since": "2026-12-17T02:04:47Z",
   "source": {
     "repository": "override92/aislist",
-    "commit": "445d429af5ee274a5d494fb8bc45d3bc90c75e78"
+    "commit": "0220211c0e2e738e0084aebb8890fd8d799c3192"
   },
   "totals": {
-    "channels": 94487,
-    "source_entries": 97125,
-    "added": 1,
-    "removed": 9
+    "channels": 94481,
+    "source_entries": 98425,
+    "added": 11,
+    "removed": 17
   },
   "lists": {
     "blocklist": {
-      "channels": 92928,
-      "source_entries": 95525,
-      "added": 1,
-      "removed": 9,
-      "source_last_modified": "2026-12-29",
+      "channels": 92922,
+      "source_entries": 96808,
+      "added": 11,
+      "removed": 17,
+      "source_last_modified": "2026-12-30",
       "file": "urls/blocklist_urls.txt"
     },
     "warnlist": {
       "channels": 1559,
-      "source_entries": 1600,
+      "source_entries": 1617,
       "added": 0,
       "removed": 0,
       "source_last_modified": "2026-12-29",
@@ -32,6 +32,13 @@
     }
   },
   "history": [
+    {
+      "time": "2026-12-30T06:30:40Z",
+      "channels": 94481,
+      "source_entries": 98425,
+      "added": 11,
+      "removed": 17
+    },
     {
       "time": "2026-12-29T23:39:52Z",
       "channels": 94487,
